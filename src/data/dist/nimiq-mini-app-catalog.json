@@ -520,6 +520,55 @@
       ]
     },
     {
+      "name": "Nimbles",
+      "slug": "nimbles",
+      "category": "Games",
+      "url": "https://nimbles-mainnet.fly.dev",
+      "source": "https://github.com/ashThunder/nimbles",
+      "developer": "@AshThunder",
+      "description": "Skill-only games inside Nimiq Pay. Play free, or stake NIM against real rivals. Get paid instantly or lock your wins in a savings jar to earn interest.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/ashthunder-nimbles.svg",
+      "featured": false,
+      "id": "nimiq/nimbles",
+      "type": "nimiq",
+      "availability": "listed",
+      "submissions": [
+        {
+          "id": "cycle3/ashthunder",
+          "cycle": "cycle3",
+          "login": "AshThunder",
+          "name": "Nimbles",
+          "url": "https://nimbles-mainnet.fly.dev",
+          "source": "https://github.com/AshThunder/nimbles",
+          "category": "Earn",
+          "description": "18 skill-only games inside Nimiq Pay: Darts, Speed Math, Solitaire, Carrom, Splat Royale and more. Play free or stake NIM against real rivals. No dice, no random draws, just aim, timing and fast thinking. Lock winnings in a savings jar and earn from a pool funded by a 2% pot fee.",
+          "tagline": "Skill games with real stakes. No luck, just you.",
+          "icon": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/icon.png",
+          "thumbnail": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/thumbnail.png",
+          "screenshots": [
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/screenshot-1.png",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/screenshot-2.png",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/screenshot-3.png",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/screenshot-4.png",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/screenshot-5.png"
+          ],
+          "video": "https://youtu.be/v1JuvUIOjI0?si=DBTvV7WVHCgDcb8n",
+          "pricing": "Free",
+          "submittedAt": "2026-11-04T23:00:33.886Z",
+          "teamName": null,
+          "teamMembers": [],
+          "award": {
+            "title": "Community Council Bonus",
+            "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-3-winner-announcement/"
+          },
+          "launch": {
+            "status": "reachable",
+            "reason": "HTTP 200"
+          }
+        }
+      ]
+    },
+    {
       "name": "NimBooks",
       "slug": "nimbooks",
       "category": "Productivity",
@@ -4767,7 +4816,7 @@
       "source": "https://github.com/Benita2001/NimCare",
       "developer": "@Benita2001",
       "featured": false,
-      "availability": "unavailable",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle2/benita2001",
@@ -4792,8 +4841,8 @@
           "teamName": "Benita",
           "teamMembers": [],
           "launch": {
-            "status": "unavailable",
-            "reason": "HTTP 402"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -6826,7 +6875,7 @@
       "source": "https://github.com/levithefirst/preventah",
       "developer": "@levithefirst",
       "featured": false,
-      "availability": "unavailable",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle2/levithefirst",
@@ -6851,8 +6900,8 @@
           "teamName": null,
           "teamMembers": [],
           "launch": {
-            "status": "unavailable",
-            "reason": "HTTP 402"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -10285,7 +10334,7 @@
       "source": "https://github.com/Alike001/nimclaim",
       "developer": "@Alike001",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unconfirmed",
       "submissions": [
         {
           "id": "cycle3/alike001",
@@ -10310,9 +10359,8 @@
           "teamName": null,
           "teamMembers": [],
           "launch": {
-            "status": "reachable",
-            "reason": "Previously reachable; latest check inconclusive",
-            "stale": true
+            "status": "unconfirmed",
+            "reason": "HTTP 503"
           }
         }
       ]
@@ -10361,55 +10409,6 @@
       ]
     },
     {
-      "id": "competition/cycle3/ashthunder",
-      "slug": "ashthunder",
-      "type": null,
-      "category": null,
-      "name": "Nimbles",
-      "url": "https://nimbles-mainnet.fly.dev",
-      "description": "Skill games with real stakes. No luck, just you.",
-      "logo": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/icon.png",
-      "source": "https://github.com/AshThunder/nimbles",
-      "developer": "@AshThunder",
-      "featured": false,
-      "availability": "reachable",
-      "submissions": [
-        {
-          "id": "cycle3/ashthunder",
-          "cycle": "cycle3",
-          "login": "AshThunder",
-          "name": "Nimbles",
-          "url": "https://nimbles-mainnet.fly.dev",
-          "source": "https://github.com/AshThunder/nimbles",
-          "category": "Earn",
-          "description": "18 skill-only games inside Nimiq Pay: Darts, Speed Math, Solitaire, Carrom, Splat Royale and more. Play free or stake NIM against real rivals. No dice, no random draws, just aim, timing and fast thinking. Lock winnings in a savings jar and earn from a pool funded by a 2% pot fee.",
-          "tagline": "Skill games with real stakes. No luck, just you.",
-          "icon": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/icon.png",
-          "thumbnail": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/thumbnail.png",
-          "screenshots": [
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/screenshot-1.png",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/screenshot-2.png",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/screenshot-3.png",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/screenshot-4.png",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/AshThunder/screenshot-5.png"
-          ],
-          "video": "https://youtu.be/v1JuvUIOjI0?si=DBTvV7WVHCgDcb8n",
-          "pricing": "Free",
-          "submittedAt": "2026-11-04T23:00:33.886Z",
-          "teamName": null,
-          "teamMembers": [],
-          "award": {
-            "title": "Community Council Bonus",
-            "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-3-winner-announcement/"
-          },
-          "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
-          }
-        }
-      ]
-    },
-    {
       "id": "competition/cycle3/avaramahmood",
       "slug": "avaramahmood",
       "type": null,
@@ -10421,7 +10420,7 @@
       "source": "https://github.com/avaramahmood/nimstage",
       "developer": "@avaramahmood",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unconfirmed",
       "submissions": [
         {
           "id": "cycle3/avaramahmood",
@@ -10448,9 +10447,8 @@
           "teamName": "Mahmood",
           "teamMembers": [],
           "launch": {
-            "status": "reachable",
-            "reason": "Previously reachable; latest check inconclusive",
-            "stale": true
+            "status": "unconfirmed",
+            "reason": "HTTP 503"
           }
         }
       ]
@@ -12758,7 +12756,7 @@
       "source": "https://github.com/Sujal-das-00/pet-care.git",
       "developer": "@Sujal-das-00",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unconfirmed",
       "submissions": [
         {
           "id": "cycle3/sujal-das-00",
@@ -12787,9 +12785,8 @@
             "sujal das"
           ],
           "launch": {
-            "status": "reachable",
-            "reason": "Previously reachable; latest check inconclusive",
-            "stale": true
+            "status": "unconfirmed",
+            "reason": "HTTP 503"
           }
         }
       ]
