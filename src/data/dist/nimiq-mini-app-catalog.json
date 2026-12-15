@@ -6875,7 +6875,7 @@
       "source": "https://github.com/levithefirst/preventah",
       "developer": "@levithefirst",
       "featured": false,
-      "availability": "unavailable",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle2/levithefirst",
@@ -6900,8 +6900,8 @@
           "teamName": null,
           "teamMembers": [],
           "launch": {
-            "status": "unavailable",
-            "reason": "HTTP 402"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -10231,7 +10231,8 @@
           "teamMembers": [],
           "launch": {
             "status": "reachable",
-            "reason": "HTTP 200"
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
