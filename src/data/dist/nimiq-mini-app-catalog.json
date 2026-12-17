@@ -7049,7 +7049,7 @@
       "source": "https://github.com/miao-yu/nimiq-cafe",
       "developer": "@miao-yu",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unconfirmed",
       "submissions": [
         {
           "id": "cycle2/miao-yu",
@@ -7076,9 +7076,8 @@
           "teamName": null,
           "teamMembers": [],
           "launch": {
-            "status": "reachable",
-            "reason": "Previously reachable; latest check inconclusive",
-            "stale": true
+            "status": "unconfirmed",
+            "reason": "ABORT_ERR"
           }
         }
       ]
