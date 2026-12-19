@@ -55,8 +55,8 @@
           "teamMembers": [],
           "xAccount": "investorphem",
           "launch": {
-            "status": "unavailable",
-            "reason": "HTTP 402"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -7204,7 +7204,7 @@
       "source": "https://github.com/miao-yu/nimiq-cafe",
       "developer": "@miao-yu",
       "featured": false,
-      "availability": "unconfirmed",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle2/miao-yu",
@@ -7232,8 +7232,8 @@
           "teamMembers": [],
           "xAccount": "Nimiq_Cafe",
           "launch": {
-            "status": "unconfirmed",
-            "reason": "ABORT_ERR"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -12694,7 +12694,8 @@
           "xAccount": "2730Thakur12618",
           "launch": {
             "status": "reachable",
-            "reason": "HTTP 200"
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
