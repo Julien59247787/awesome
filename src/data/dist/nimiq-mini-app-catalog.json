@@ -8681,7 +8681,7 @@
       "source": "https://github.com/ramakrishnanhulk20/vettai",
       "developer": "@ramakrishnanhulk20",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unavailable",
       "submissions": [
         {
           "id": "cycle2/ramakrishnanhulk20",
@@ -8709,8 +8709,8 @@
           "teamMembers": [],
           "xAccount": "ram_krish2000",
           "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
+            "status": "unavailable",
+            "reason": "HTTP 404"
           }
         }
       ]
@@ -12665,7 +12665,7 @@
       "source": "https://github.com/Prashant-thakur77/Zamu",
       "developer": "@Prashant-thakur77",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unconfirmed",
       "submissions": [
         {
           "id": "cycle3/prashant-thakur77",
@@ -12693,9 +12693,8 @@
           "teamMembers": [],
           "xAccount": "2730Thakur12618",
           "launch": {
-            "status": "reachable",
-            "reason": "Previously reachable; latest check inconclusive",
-            "stale": true
+            "status": "unconfirmed",
+            "reason": "ABORT_ERR"
           }
         }
       ]
