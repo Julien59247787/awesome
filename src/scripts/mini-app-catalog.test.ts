@@ -62,6 +62,33 @@ test('enriches the curated app, keeps its route, and preserves each cycle and aw
   assert.deepEqual(app.submissions[0]?.award, { title: 'Pay winner', announcement: awards[0]?.announcement })
 })
 
+test('joins a submission to its curated app after the launch URL changes', () => {
+  const catalog = buildMiniAppCatalog(curated, { commit, apps: [
+    submission('cycle3', 'Builder', { url: 'https://pact-old.example/' }),
+  ] }, awards)
+
+  assert.deepEqual(catalog.apps.map(app => [app.id, app.url, app.submissions[0]?.award?.title]), [
+    ['nimiq/pact', curatedApp.url, 'Pay winner'],
+  ])
+})
+
+test('keeps a moved submission separate when its name or builder differs from the curated app', () => {
+  const url = 'https://pact-old.example/'
+  const catalog = buildMiniAppCatalog(curated, { commit, apps: [
+    submission('cycle1', 'Builder', { url, app_name: 'Other' }),
+    submission('cycle1', 'Forker', { url: 'https://fork.example/' }),
+  ] }, [])
+
+  assert.deepEqual(catalog.apps.map(app => app.id), ['nimiq/pact', 'competition/cycle1/builder', 'competition/cycle1/forker'])
+})
+
+test('prefers the curated app with the same launch URL over another listing of that app', () => {
+  const evmApp = { ...curatedApp, url: 'https://evm.pact.example/' }
+  const catalog = buildMiniAppCatalog({ nimiq: [curatedApp], evm: [evmApp] }, { commit, apps: [submission('cycle1', 'Builder')] }, [])
+
+  assert.deepEqual(catalog.apps.map(app => [app.id, app.submissions.length]), [['nimiq/pact', 1], ['evm/pact', 0]])
+})
+
 test('keeps different apps with the same name and admits reachable entries automatically', () => {
   const firstUrl = 'https://working.example/launch?example=1'
   const secondUrl = 'https://working.example/other'

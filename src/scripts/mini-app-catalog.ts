@@ -149,13 +149,25 @@ function sameLaunch(left: CompetitionSubmission, right: Pick<CuratedApp, 'url' |
   return !!launch && !!source && launch === launchKey(right.url) && source === sourceKey(right.source)
 }
 
-function isReentry(left: CompetitionSubmission, right: CompetitionSubmission) {
-  if (sameLaunch(left, right))
-    return true
+function sameProject(left: CompetitionSubmission, right: Pick<CompetitionSubmission, 'source' | 'login' | 'name'>) {
   const source = sourceKey(left.source)
   return !!source && source === sourceKey(right.source)
     && left.login.toLowerCase() === right.login.toLowerCase()
     && nameKey(left.name) === nameKey(right.name)
+}
+
+function isReentry(left: CompetitionSubmission, right: CompetitionSubmission) {
+  return sameLaunch(left, right) || sameProject(left, right)
+}
+
+function findCuratedMatches(submissions: CompetitionSubmission[], curatedApps: CatalogApp[]) {
+  const launchMatches = curatedApps.filter(app => submissions.some(entry => sameLaunch(entry, app)))
+  if (launchMatches.length)
+    return launchMatches
+  return curatedApps.filter((app) => {
+    const login = app.developer?.replace(/^@/, '') ?? ''
+    return submissions.some(entry => sameProject(entry, { source: app.source, login, name: app.name }))
+  })
 }
 
 function submitId(cycle: string, login: string) {
@@ -257,7 +269,7 @@ export function buildMiniAppCatalog(
   for (const group of groups) {
     const first = group[0]!
     const submissions = [...group].reverse()
-    const matches = curatedApps.filter(app => submissions.some(entry => sameLaunch(entry, app)))
+    const matches = findCuratedMatches(submissions, curatedApps)
     if (matches.length === 1) {
       matches[0]!.submissions.push(...submissions)
       continue
