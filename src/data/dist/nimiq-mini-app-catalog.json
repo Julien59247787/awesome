@@ -326,6 +326,62 @@
       "submissions": []
     },
     {
+      "name": "Kickback",
+      "slug": "kickback",
+      "category": "Earning",
+      "url": "https://kickback-nim.xyz/",
+      "source": "https://github.com/shrooms08/kickback",
+      "developer": "@shrooms08",
+      "description": "Stake NIM once with a direct-payout pool and split every kickback your way: send some to someone you care about, restake some, keep the rest.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/shrooms08-kickback.svg",
+      "featured": false,
+      "media": {
+        "cover": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-kickback/cover.png",
+        "wide": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-kickback/wide.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-kickback/screenshot-1.png"
+        ]
+      },
+      "id": "nimiq/kickback",
+      "type": "nimiq",
+      "availability": "listed",
+      "submissions": [
+        {
+          "id": "cycle3/shrooms08",
+          "cycle": "cycle3",
+          "login": "shrooms08",
+          "name": "Kickback",
+          "url": "https://kickback-ecru.vercel.app/",
+          "source": "https://github.com/shrooms08/kickback",
+          "category": "Earn",
+          "description": "Stake NIM once with a direct-payout pool. About every 12 hours the pool pays you a kickback, and Kickback splits it the way you choose: send part to someone you care about, restake part, keep the rest. Your stake is never touched.",
+          "tagline": "Your staking rewards, shared the way you choose.",
+          "icon": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/icon.png",
+          "thumbnail": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/thumbnail.png",
+          "screenshots": [
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-1.jpg",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-2.jpg",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-3.jpg",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-4.jpg"
+          ],
+          "video": "https://youtube.com/shorts/-LD9doYPqPE",
+          "pricing": "Free",
+          "submittedAt": "2026-11-11T09:06:45.985Z",
+          "teamName": "breeklayer",
+          "teamMembers": [],
+          "xAccount": "shroomsgotsol",
+          "award": {
+            "title": "Earn winner",
+            "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-3-winner-announcement/"
+          },
+          "launch": {
+            "status": "reachable",
+            "reason": "HTTP 200"
+          }
+        }
+      ]
+    },
+    {
       "name": "Kittora",
       "slug": "kittora",
       "category": "Earning",
@@ -10428,7 +10484,7 @@
       "source": "https://github.com/adam21426384/Deal-Jar.git",
       "developer": "@adam21426384",
       "featured": false,
-      "availability": "unconfirmed",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle3/adam21426384",
@@ -10456,8 +10512,8 @@
           "teamMembers": [],
           "xAccount": "bylinespace",
           "launch": {
-            "status": "unconfirmed",
-            "reason": "HTTP 503"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -10562,7 +10618,7 @@
       "source": "https://github.com/Alike001/nimclaim",
       "developer": "@Alike001",
       "featured": false,
-      "availability": "unconfirmed",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle3/alike001",
@@ -10588,8 +10644,8 @@
           "teamMembers": [],
           "xAccount": "IamAlikeX",
           "launch": {
-            "status": "unconfirmed",
-            "reason": "HTTP 503"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -10650,7 +10706,7 @@
       "source": "https://github.com/avaramahmood/nimstage",
       "developer": "@avaramahmood",
       "featured": false,
-      "availability": "unconfirmed",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle3/avaramahmood",
@@ -10678,8 +10734,8 @@
           "teamMembers": [],
           "xAccount": null,
           "launch": {
-            "status": "unconfirmed",
-            "reason": "HTTP 503"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -12885,55 +12941,6 @@
       ]
     },
     {
-      "id": "competition/cycle3/shrooms08",
-      "slug": "shrooms08",
-      "type": null,
-      "category": null,
-      "name": "Kickback",
-      "url": "https://kickback-ecru.vercel.app/",
-      "description": "Your staking rewards, shared the way you choose.",
-      "logo": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/icon.png",
-      "source": "https://github.com/shrooms08/kickback",
-      "developer": "@shrooms08",
-      "featured": false,
-      "availability": "reachable",
-      "submissions": [
-        {
-          "id": "cycle3/shrooms08",
-          "cycle": "cycle3",
-          "login": "shrooms08",
-          "name": "Kickback",
-          "url": "https://kickback-ecru.vercel.app/",
-          "source": "https://github.com/shrooms08/kickback",
-          "category": "Earn",
-          "description": "Stake NIM once with a direct-payout pool. About every 12 hours the pool pays you a kickback, and Kickback splits it the way you choose: send part to someone you care about, restake part, keep the rest. Your stake is never touched.",
-          "tagline": "Your staking rewards, shared the way you choose.",
-          "icon": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/icon.png",
-          "thumbnail": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/thumbnail.png",
-          "screenshots": [
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-1.jpg",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-2.jpg",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-3.jpg",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-4.jpg"
-          ],
-          "video": "https://youtube.com/shorts/-LD9doYPqPE",
-          "pricing": "Free",
-          "submittedAt": "2026-11-11T09:06:45.985Z",
-          "teamName": "breeklayer",
-          "teamMembers": [],
-          "xAccount": "shroomsgotsol",
-          "award": {
-            "title": "Earn winner",
-            "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-3-winner-announcement/"
-          },
-          "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
-          }
-        }
-      ]
-    },
-    {
       "id": "competition/cycle3/skymiller1509-blip",
       "slug": "skymiller1509-blip",
       "type": null,
@@ -13542,7 +13549,7 @@
         "nimiq/cedinest",
         "competition/cycle2/julien59247787",
         "competition/cycle3/bennytimz",
-        "competition/cycle3/shrooms08",
+        "nimiq/kickback",
         "competition/cycle3/efeaizesogie",
         "competition/cycle3/onad1ocrypto"
       ]
