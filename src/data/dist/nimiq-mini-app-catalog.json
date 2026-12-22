@@ -2009,7 +2009,7 @@
           "xAccount": "nimiqpools",
           "launch": {
             "status": "unconfirmed",
-            "reason": "DEPTH_ZERO_SELF_SIGNED_CERT"
+            "reason": "ABORT_ERR"
           }
         }
       ]
@@ -10679,7 +10679,7 @@
           "xAccount": null,
           "launch": {
             "status": "unconfirmed",
-            "reason": "HTTP 429"
+            "reason": "HTTP 503"
           }
         }
       ]
