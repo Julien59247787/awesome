@@ -19,12 +19,18 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: main-generated-files
+  queue: max
+
 jobs:
   update-src:
     runs-on: ubuntu-latest
     
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
       
       - name: Setup Node.js
         uses: actions/setup-node@v4

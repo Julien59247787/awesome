@@ -3,24 +3,27 @@ name: Refresh Mini App catalog
 on:
   schedule:
     - cron: '17 3 * * *'
-  push:
+  workflow_run:
+    workflows: [Update Source]
+    types: [completed]
     branches: [main]
-    paths: [src/data/nimiq-mini-app-collections.json]
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: mini-app-catalog
+  group: main-generated-files
+  queue: max
 
 jobs:
   refresh:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           persist-credentials: false
 
       - uses: actions/setup-node@v4
@@ -55,6 +58,7 @@ jobs:
             const current = await readFile(path)
             if (content.equals(current)) return
 
+            const { stdout: checkedOutHead } = await exec.getExecOutput('git', ['rev-parse', 'HEAD'])
             const { owner, repo } = context.repo
             const result = await github.graphql(`
               mutation ($input: CreateCommitOnBranchInput!) {
@@ -65,7 +69,7 @@ jobs:
             `, {
               input: {
                 branch: { repositoryNameWithOwner: `${owner}/${repo}`, branchName: context.ref.replace('refs/heads/', '') },
-                expectedHeadOid: context.sha,
+                expectedHeadOid: checkedOutHead.trim(),
                 message: { headline: 'chore(catalog): refresh mini apps' },
                 fileChanges: { additions: [{ path, contents: content.toString('base64') }] },
               },
