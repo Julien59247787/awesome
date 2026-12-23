@@ -1297,6 +1297,86 @@
       ]
     },
     {
+      "name": "Validator Swipe",
+      "slug": "validator-swipe",
+      "category": "Earning",
+      "url": "https://validator-swipe.nimiq-ju.fr",
+      "source": "https://github.com/Julien59247787/nimiq-app-validatorswipe",
+      "developer": "@Julien59247787",
+      "description": "Compare Nimiq validators by uptime, reliability and reward rate, then stake, add and unstake NIM from Nimiq Pay. 11 languages. The app never holds your NIM.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/julien59247787-validator-swipe.svg",
+      "featured": false,
+      "id": "nimiq/validator-swipe",
+      "type": "nimiq",
+      "availability": "listed",
+      "submissions": [
+        {
+          "id": "cycle3/julien59247787",
+          "cycle": "cycle3",
+          "login": "Julien59247787",
+          "name": "Validator Swipe",
+          "url": "https://validator-swipe.nimiq-ju.fr",
+          "source": "https://github.com/Julien59247787/nimiq-app-validatorswipe",
+          "category": "Earn",
+          "description": "Swipe through real Nimiq validators (uptime, reliability, reward rate), then stake, add and unstake from Nimiq Pay. Live staker state and unlock block from the chain, a 5 NIM safety reserve, 11 languages, zero custody.",
+          "tagline": "Swipe through Nimiq validators, stake and unstake safely from Nimiq Pay.",
+          "icon": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/icon.png",
+          "thumbnail": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/thumbnail.png",
+          "screenshots": [
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/screenshot-1.jpg",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/screenshot-2.jpg",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/screenshot-3.jpg",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/screenshot-4.jpg",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/screenshot-5.jpg"
+          ],
+          "video": "https://youtube.com/shorts/AySK6sId--8",
+          "pricing": "Free",
+          "submittedAt": "2026-11-11T20:12:31.580Z",
+          "teamName": "@Ju'Team",
+          "teamMembers": [
+            "Claude"
+          ],
+          "xAccount": "julien59247787",
+          "launch": {
+            "status": "reachable",
+            "reason": "HTTP 200"
+          }
+        },
+        {
+          "id": "cycle2/julien59247787",
+          "cycle": "cycle2",
+          "login": "Julien59247787",
+          "name": "Validator Swipe",
+          "url": "https://validator-swipe.nimiq-ju.fr",
+          "source": "https://github.com/Julien59247787/nimiq-app-validatorswipe",
+          "category": "On-chain services",
+          "description": "Validator Swipe turns choosing a Nimiq validator — usually a dry stats table — into a fast, informed decision. Compare ~40 real validators by uptime, reliability and reward rate, set favorites aside, then delegate for real in one tap. Built for anyone who wants to stake NIM witho",
+          "tagline": "Pick your Nimiq validator with a swipe, delegate with a tap.",
+          "icon": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle2/Julien59247787/icon.png",
+          "thumbnail": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle2/Julien59247787/thumbnail.png",
+          "screenshots": [
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle2/Julien59247787/screenshot-1.png",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle2/Julien59247787/screenshot-2.png",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle2/Julien59247787/screenshot-3.png",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle2/Julien59247787/screenshot-4.png",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle2/Julien59247787/screenshot-5.png"
+          ],
+          "video": "https://www.loom.com/share/8fd6134c0dff4960820c72df784846a7",
+          "pricing": "Free",
+          "submittedAt": "2026-09-18T20:41:35.780Z",
+          "teamName": "Ju",
+          "teamMembers": [
+            "Claude"
+          ],
+          "xAccount": "Julien59247787",
+          "launch": {
+            "status": "reachable",
+            "reason": "HTTP 200"
+          }
+        }
+      ]
+    },
+    {
       "name": "EVM Mini Wallet",
       "slug": "evm-mini-wallet",
       "category": "Productivity",
@@ -4744,7 +4824,7 @@
       "source": "https://github.com/Andjroo111/nimiq-kids",
       "developer": "@Andjroo111",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unconfirmed",
       "submissions": [
         {
           "id": "cycle2/andjroo111",
@@ -4776,9 +4856,8 @@
             "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-2-winner-announcement/"
           },
           "launch": {
-            "status": "reachable",
-            "reason": "Previously reachable; latest check inconclusive",
-            "stale": true
+            "status": "unconfirmed",
+            "reason": "HTTP 530"
           }
         }
       ]
@@ -6755,86 +6834,6 @@
             "title": "Tied 2nd place",
             "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-2-winner-announcement/"
           },
-          "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
-          }
-        }
-      ]
-    },
-    {
-      "id": "competition/cycle2/julien59247787",
-      "slug": "julien59247787",
-      "type": null,
-      "category": null,
-      "name": "Validator Swipe",
-      "url": "https://validator-swipe.nimiq-ju.fr",
-      "description": "Swipe through Nimiq validators, stake and unstake safely from Nimiq Pay.",
-      "logo": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/icon.png",
-      "source": "https://github.com/Julien59247787/nimiq-app-validatorswipe",
-      "developer": "@Julien59247787",
-      "featured": false,
-      "availability": "reachable",
-      "submissions": [
-        {
-          "id": "cycle3/julien59247787",
-          "cycle": "cycle3",
-          "login": "Julien59247787",
-          "name": "Validator Swipe",
-          "url": "https://validator-swipe.nimiq-ju.fr",
-          "source": "https://github.com/Julien59247787/nimiq-app-validatorswipe",
-          "category": "Earn",
-          "description": "Swipe through real Nimiq validators (uptime, reliability, reward rate), then stake, add and unstake from Nimiq Pay. Live staker state and unlock block from the chain, a 5 NIM safety reserve, 11 languages, zero custody.",
-          "tagline": "Swipe through Nimiq validators, stake and unstake safely from Nimiq Pay.",
-          "icon": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/icon.png",
-          "thumbnail": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/thumbnail.png",
-          "screenshots": [
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/screenshot-1.jpg",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/screenshot-2.jpg",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/screenshot-3.jpg",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/screenshot-4.jpg",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/Julien59247787/screenshot-5.jpg"
-          ],
-          "video": "https://youtube.com/shorts/AySK6sId--8",
-          "pricing": "Free",
-          "submittedAt": "2026-11-11T20:12:31.580Z",
-          "teamName": "@Ju'Team",
-          "teamMembers": [
-            "Claude"
-          ],
-          "xAccount": "julien59247787",
-          "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
-          }
-        },
-        {
-          "id": "cycle2/julien59247787",
-          "cycle": "cycle2",
-          "login": "Julien59247787",
-          "name": "Validator Swipe",
-          "url": "https://validator-swipe.nimiq-ju.fr",
-          "source": "https://github.com/Julien59247787/nimiq-app-validatorswipe",
-          "category": "On-chain services",
-          "description": "Validator Swipe turns choosing a Nimiq validator — usually a dry stats table — into a fast, informed decision. Compare ~40 real validators by uptime, reliability and reward rate, set favorites aside, then delegate for real in one tap. Built for anyone who wants to stake NIM witho",
-          "tagline": "Pick your Nimiq validator with a swipe, delegate with a tap.",
-          "icon": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle2/Julien59247787/icon.png",
-          "thumbnail": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle2/Julien59247787/thumbnail.png",
-          "screenshots": [
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle2/Julien59247787/screenshot-1.png",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle2/Julien59247787/screenshot-2.png",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle2/Julien59247787/screenshot-3.png",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle2/Julien59247787/screenshot-4.png",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle2/Julien59247787/screenshot-5.png"
-          ],
-          "video": "https://www.loom.com/share/8fd6134c0dff4960820c72df784846a7",
-          "pricing": "Free",
-          "submittedAt": "2026-09-18T20:41:35.780Z",
-          "teamName": "Ju",
-          "teamMembers": [
-            "Claude"
-          ],
-          "xAccount": "Julien59247787",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10514,8 +10513,7 @@
           "xAccount": "bylinespace",
           "launch": {
             "status": "reachable",
-            "reason": "Previously reachable; latest check inconclusive",
-            "stale": true
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -10647,8 +10645,7 @@
           "xAccount": "IamAlikeX",
           "launch": {
             "status": "reachable",
-            "reason": "Previously reachable; latest check inconclusive",
-            "stale": true
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -10738,8 +10735,7 @@
           "xAccount": null,
           "launch": {
             "status": "reachable",
-            "reason": "Previously reachable; latest check inconclusive",
-            "stale": true
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -11853,7 +11849,7 @@
       "source": "https://github.com/greyw0rks/bountex",
       "developer": "@greyw0rks",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unavailable",
       "submissions": [
         {
           "id": "cycle3/greyw0rks",
@@ -11881,8 +11877,8 @@
           "teamMembers": [],
           "xAccount": null,
           "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
+            "status": "unavailable",
+            "reason": "HTTP 402"
           }
         }
       ]
@@ -13551,7 +13547,7 @@
         "nimiq/kuza",
         "nimiq/nimbooks",
         "nimiq/cedinest",
-        "competition/cycle2/julien59247787",
+        "nimiq/validator-swipe",
         "competition/cycle3/bennytimz",
         "nimiq/kickback",
         "competition/cycle3/efeaizesogie",
