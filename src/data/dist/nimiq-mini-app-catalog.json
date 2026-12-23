@@ -1306,6 +1306,9 @@
       "description": "Compare Nimiq validators by uptime, reliability and reward rate, then stake, add and unstake NIM from Nimiq Pay. 11 languages. The app never holds your NIM.",
       "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/julien59247787-validator-swipe.svg",
       "featured": false,
+      "media": {
+        "wide": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-validator-swipe/wide.png"
+      },
       "id": "nimiq/validator-swipe",
       "type": "nimiq",
       "availability": "listed",
@@ -4824,7 +4827,7 @@
       "source": "https://github.com/Andjroo111/nimiq-kids",
       "developer": "@Andjroo111",
       "featured": false,
-      "availability": "unconfirmed",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle2/andjroo111",
@@ -4856,8 +4859,8 @@
             "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-2-winner-announcement/"
           },
           "launch": {
-            "status": "unconfirmed",
-            "reason": "HTTP 530"
+            "status": "reachable",
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -7289,7 +7292,8 @@
           "xAccount": "Nimiq_Cafe",
           "launch": {
             "status": "reachable",
-            "reason": "HTTP 200"
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
@@ -10513,7 +10517,8 @@
           "xAccount": "bylinespace",
           "launch": {
             "status": "reachable",
-            "reason": "HTTP 200"
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
@@ -10645,7 +10650,8 @@
           "xAccount": "IamAlikeX",
           "launch": {
             "status": "reachable",
-            "reason": "HTTP 200"
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
@@ -10735,7 +10741,8 @@
           "xAccount": null,
           "launch": {
             "status": "reachable",
-            "reason": "HTTP 200"
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
