@@ -25,6 +25,7 @@
 - [Kickback](https://kickback-nim.xyz/) ([Source](https://github.com/shrooms08/kickback)) ([@shrooms08](https://github.com/shrooms08)): Stake NIM once with a direct-payout pool and split every kickback your way: send some to someone you care about, restake some, keep the rest.
 - [Kittora](https://kittora.xyz) ([Source](https://github.com/Stella112/kittora)) ([@Stella112](https://github.com/Stella112)): Save in USDT that earns and run esusu/ajo savings groups: shares, loans with guarantors, a social fund and Share-Out, with no gas fees
 - [Kuza](https://kuza.swiftbotlab.workers.dev/) ([Source](https://github.com/swiftbotlabs/kuza)) ([@swiftbotlabs](https://github.com/swiftbotlabs)): Savings goals that grow in your own NIM stake. Set a goal, stake toward it with a validator, and let friends chip in with a link. Kuza never holds your NIM.
+- [Validator Swipe](https://validator-swipe.nimiq-ju.fr) ([Source](https://github.com/Julien59247787/nimiq-app-validatorswipe)) ([@Julien59247787](https://github.com/Julien59247787)): Compare Nimiq validators by uptime, reliability and reward rate, then stake, add and unstake NIM from Nimiq Pay. 11 languages. The app never holds your NIM.
 
 #### Marketplaces
 

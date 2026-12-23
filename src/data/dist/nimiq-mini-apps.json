@@ -366,6 +366,18 @@
       "developer": "@kaelah971",
       "featured": false,
       "slug": "thence"
+    },
+    {
+      "name": "Validator Swipe",
+      "url": "https://validator-swipe.nimiq-ju.fr",
+      "type": "nimiq",
+      "category": "Earning",
+      "description": "Compare Nimiq validators by uptime, reliability and reward rate, then stake, add and unstake NIM from Nimiq Pay. 11 languages. The app never holds your NIM.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/julien59247787-validator-swipe.svg",
+      "source": "https://github.com/Julien59247787/nimiq-app-validatorswipe",
+      "developer": "@Julien59247787",
+      "featured": false,
+      "slug": "validator-swipe"
     }
   ],
   "evm": [
