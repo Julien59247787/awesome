@@ -1,5 +1,5 @@
 import type { InferOutput } from 'valibot'
-import { array, boolean, nullable, object, optional, parse, pipe, regex, safeParse, string } from 'valibot'
+import { array, boolean, minLength, nullable, object, optional, parse, pipe, regex, safeParse, string } from 'valibot'
 import { MiniAppCategorySchema } from './mini-app-categories.js'
 import { MiniAppMediaSchema } from './mini-app-media.js'
 
@@ -37,6 +37,7 @@ const FeedSchema = object({
     submitted_at: optional(string()),
     team_name: optional(nullable(string())),
     team_members: optional(nullable(array(string()))),
+    x_account: optional(nullable(string())),
   })),
 })
 
@@ -44,6 +45,13 @@ const AwardsSchema = array(object({
   cycle: CycleSchema,
   announcement: string(),
   winners: array(object({ login: LoginSchema, title: string() })),
+}))
+
+const CollectionsSchema = array(object({
+  id: pipe(string(), regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)),
+  title: string(),
+  description: string(),
+  apps: pipe(array(string()), minLength(2)),
 }))
 
 const TYPES = ['nimiq', 'evm'] as const
@@ -76,6 +84,7 @@ export interface CompetitionSubmission {
   submittedAt?: string
   teamName?: string | null
   teamMembers: string[]
+  xAccount: string | null
   award?: { title: string, announcement: string }
   launch: LaunchCheck
 }
@@ -89,10 +98,13 @@ export interface CatalogApp extends Omit<CuratedApp, 'category'> {
   submissions: CompetitionSubmission[]
 }
 
+export type MiniAppCollection = InferOutput<typeof CollectionsSchema>[number]
+
 export interface MiniAppCatalog {
   version: 1
   competitionCommit: string
   apps: CatalogApp[]
+  collections: MiniAppCollection[]
 }
 
 function webUrl(value: string | undefined) {
@@ -105,6 +117,11 @@ function webUrl(value: string | undefined) {
   catch {
     return null
   }
+}
+
+function xHandle(value: string | null | undefined) {
+  const text = value?.trim() ?? ''
+  return text.match(/(?:(?:x|twitter)\.com\/|@)(\w{1,15})\b/i)?.[1] ?? (/^\w{1,15}$/.test(text) ? text : null)
 }
 
 function launchKey(value: string) {
@@ -132,13 +149,25 @@ function sameLaunch(left: CompetitionSubmission, right: Pick<CuratedApp, 'url' |
   return !!launch && !!source && launch === launchKey(right.url) && source === sourceKey(right.source)
 }
 
-function isReentry(left: CompetitionSubmission, right: CompetitionSubmission) {
-  if (sameLaunch(left, right))
-    return true
+function sameProject(left: CompetitionSubmission, right: Pick<CompetitionSubmission, 'source' | 'login' | 'name'>) {
   const source = sourceKey(left.source)
   return !!source && source === sourceKey(right.source)
     && left.login.toLowerCase() === right.login.toLowerCase()
     && nameKey(left.name) === nameKey(right.name)
+}
+
+function isReentry(left: CompetitionSubmission, right: CompetitionSubmission) {
+  return sameLaunch(left, right) || sameProject(left, right)
+}
+
+function findCuratedMatches(submissions: CompetitionSubmission[], curatedApps: CatalogApp[]) {
+  const launchMatches = curatedApps.filter(app => submissions.some(entry => sameLaunch(entry, app)))
+  if (launchMatches.length)
+    return launchMatches
+  return curatedApps.filter((app) => {
+    const login = app.developer?.replace(/^@/, '') ?? ''
+    return submissions.some(entry => sameProject(entry, { source: app.source, login, name: app.name }))
+  })
 }
 
 function submitId(cycle: string, login: string) {
@@ -169,6 +198,7 @@ export function buildMiniAppCatalog(
   competitionInput: unknown,
   awardsInput: unknown,
   checks: Readonly<Record<string, LaunchCheck>> = {},
+  collectionsInput: unknown = [],
 ): MiniAppCatalog {
   const curated = parse(object({ nimiq: array(CuratedAppSchema), evm: array(CuratedAppSchema) }), curatedInput)
   const feed = parse(FeedSchema, competitionInput)
@@ -219,6 +249,7 @@ export function buildMiniAppCatalog(
       submittedAt: entry.submitted_at,
       teamName: entry.team_name,
       teamMembers: entry.team_members ?? [],
+      xAccount: xHandle(entry.x_account),
       award: awards.get(id),
       launch: Object.hasOwn(checks, url) ? checks[url]! : { status: 'unconfirmed', reason: 'Unchecked' },
     }
@@ -238,7 +269,7 @@ export function buildMiniAppCatalog(
   for (const group of groups) {
     const first = group[0]!
     const submissions = [...group].reverse()
-    const matches = curatedApps.filter(app => submissions.some(entry => sameLaunch(entry, app)))
+    const matches = findCuratedMatches(submissions, curatedApps)
     if (matches.length === 1) {
       matches[0]!.submissions.push(...submissions)
       continue
@@ -263,5 +294,27 @@ export function buildMiniAppCatalog(
     })
   }
 
-  return { version: 1, competitionCommit: feed.commit, apps: [...curatedApps, ...competitionApps] }
+  const apps = [...curatedApps, ...competitionApps]
+  return { version: 1, competitionCommit: feed.commit, apps, collections: buildCollections(collectionsInput, apps) }
+}
+
+export function parseMiniAppCollections(input: unknown): MiniAppCollection[] {
+  const collections = parse(CollectionsSchema, input)
+  const ids = new Set<string>()
+  for (const collection of collections) {
+    if (ids.has(collection.id))
+      throw new Error(`Duplicate collection: ${collection.id}`)
+    ids.add(collection.id)
+    if (new Set(collection.apps).size !== collection.apps.length)
+      throw new Error(`Collection ${collection.id} lists an app twice`)
+  }
+  return collections
+}
+
+function buildCollections(input: unknown, apps: CatalogApp[]) {
+  const collections = parseMiniAppCollections(input)
+  const shown = new Set(apps.filter(app => app.availability === 'listed' || app.availability === 'reachable').map(app => app.id))
+  return collections
+    .map(collection => ({ ...collection, apps: collection.apps.filter(id => shown.has(id)) }))
+    .filter(collection => collection.apps.length >= 2)
 }

@@ -62,6 +62,33 @@ test('enriches the curated app, keeps its route, and preserves each cycle and aw
   assert.deepEqual(app.submissions[0]?.award, { title: 'Pay winner', announcement: awards[0]?.announcement })
 })
 
+test('joins a submission to its curated app after the launch URL changes', () => {
+  const catalog = buildMiniAppCatalog(curated, { commit, apps: [
+    submission('cycle3', 'Builder', { url: 'https://pact-old.example/' }),
+  ] }, awards)
+
+  assert.deepEqual(catalog.apps.map(app => [app.id, app.url, app.submissions[0]?.award?.title]), [
+    ['nimiq/pact', curatedApp.url, 'Pay winner'],
+  ])
+})
+
+test('keeps a moved submission separate when its name or builder differs from the curated app', () => {
+  const url = 'https://pact-old.example/'
+  const catalog = buildMiniAppCatalog(curated, { commit, apps: [
+    submission('cycle1', 'Builder', { url, app_name: 'Other' }),
+    submission('cycle1', 'Forker', { url: 'https://fork.example/' }),
+  ] }, [])
+
+  assert.deepEqual(catalog.apps.map(app => app.id), ['nimiq/pact', 'competition/cycle1/builder', 'competition/cycle1/forker'])
+})
+
+test('prefers the curated app with the same launch URL over another listing of that app', () => {
+  const evmApp = { ...curatedApp, url: 'https://evm.pact.example/' }
+  const catalog = buildMiniAppCatalog({ nimiq: [curatedApp], evm: [evmApp] }, { commit, apps: [submission('cycle1', 'Builder')] }, [])
+
+  assert.deepEqual(catalog.apps.map(app => [app.id, app.submissions.length]), [['nimiq/pact', 1], ['evm/pact', 0]])
+})
+
 test('keeps different apps with the same name and admits reachable entries automatically', () => {
   const firstUrl = 'https://working.example/launch?example=1'
   const secondUrl = 'https://working.example/other'
@@ -105,4 +132,38 @@ test('carries media submitted with a curated listing into the combined catalog',
   const catalog = buildMiniAppCatalog({ nimiq: [{ ...curatedApp, media }], evm: [] }, { commit, apps: [] }, [])
   assert.deepEqual(catalog.apps[0]?.media, media)
   assert.deepEqual(catalog.apps[0]?.submissions, [])
+})
+
+test('normalizes the submitted X account to a bare handle', () => {
+  const values = ['@builder', 'https://x.com/builder', 'twitter.com/builder', 'Team | @builder, @other', 'builder', 'not a handle', '', null, undefined]
+  const catalog = buildMiniAppCatalog({ nimiq: [], evm: [] }, { commit, apps: values.map((x_account, index) =>
+    submission('cycle1', `builder${index}`, { x_account, url: `https://pact.example/${index}`, app_name: `Pact ${index}` })) }, [])
+
+  assert.deepEqual(catalog.apps.flatMap(app => app.submissions.map(entry => entry.xAccount)), ['builder', 'builder', 'builder', 'builder', 'builder', null, null, null, null])
+})
+
+test('publishes collections with only the apps the catalog shows', () => {
+  const feed = { commit, apps: [
+    submission('cycle1', 'reachable', { url: 'https://reachable.example/', app_name: 'Reachable' }),
+    submission('cycle1', 'offline', { url: 'https://offline.example/', app_name: 'Offline' }),
+  ] }
+  const checks = {
+    'https://reachable.example/': { status: 'reachable' as const, reason: 'OK' },
+    'https://offline.example/': { status: 'unavailable' as const, reason: 'HTTP 404' },
+  }
+  const collections = [
+    { id: 'starter', title: 'Starter', description: 'First apps', apps: ['nimiq/pact', 'competition/cycle1/reachable', 'competition/cycle1/offline', 'evm/missing'] },
+    { id: 'tiny', title: 'Tiny', description: 'Too few left', apps: ['nimiq/pact', 'competition/cycle1/offline'] },
+  ]
+  const catalog = buildMiniAppCatalog(curated, feed, [], checks, collections)
+
+  assert.deepEqual(catalog.collections, [{ ...collections[0], apps: ['nimiq/pact', 'competition/cycle1/reachable'] }])
+})
+
+test('rejects malformed or duplicate collections', () => {
+  const collection = { id: 'starter', title: 'Starter', description: 'First apps', apps: ['nimiq/pact', 'evm/other'] }
+  assert.throws(() => buildMiniAppCatalog(curated, { commit, apps: [] }, [], {}, [collection, collection]), /Duplicate collection: starter/)
+  assert.throws(() => buildMiniAppCatalog(curated, { commit, apps: [] }, [], {}, [{ ...collection, apps: ['nimiq/pact', 'nimiq/pact'] }]), /lists an app twice/)
+  assert.throws(() => buildMiniAppCatalog(curated, { commit, apps: [] }, [], {}, [{ ...collection, id: 'Not a slug' }]))
+  assert.throws(() => buildMiniAppCatalog(curated, { commit, apps: [] }, [], {}, [{ ...collection, apps: ['nimiq/pact'] }]))
 })

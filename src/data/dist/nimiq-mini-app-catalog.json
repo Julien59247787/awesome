@@ -53,6 +53,7 @@
           "submittedAt": "2026-10-25T21:42:56.612Z",
           "teamName": "AbaPay",
           "teamMembers": [],
+          "xAccount": "investorphem",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -97,6 +98,7 @@
           "submittedAt": "2026-11-10T09:03:15.627Z",
           "teamName": "LynxSphynx Co.",
           "teamMembers": [],
+          "xAccount": "rofyray",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -142,6 +144,7 @@
           "submittedAt": "2026-09-12T12:37:14.194Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "cinima_app",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -204,6 +207,7 @@
             "Aziz Chourou",
             "Khadija Chourou"
           ],
+          "xAccount": "calldibs_app",
           "award": {
             "title": "Save winner",
             "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-3-winner-announcement/"
@@ -253,6 +257,7 @@
           "submittedAt": "2026-11-09T10:59:01.885Z",
           "teamName": "Team Aurora",
           "teamMembers": [],
+          "xAccount": "ola_nuell",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -297,6 +302,7 @@
           "submittedAt": "2026-09-15T13:14:50.712Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Jrken_ny",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -318,6 +324,62 @@
       "type": "nimiq",
       "availability": "listed",
       "submissions": []
+    },
+    {
+      "name": "Kickback",
+      "slug": "kickback",
+      "category": "Earning",
+      "url": "https://kickback-nim.xyz/",
+      "source": "https://github.com/shrooms08/kickback",
+      "developer": "@shrooms08",
+      "description": "Stake NIM once with a direct-payout pool and split every kickback your way: send some to someone you care about, restake some, keep the rest.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/shrooms08-kickback.svg",
+      "featured": false,
+      "media": {
+        "cover": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-kickback/cover.png",
+        "wide": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-kickback/wide.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/nimiq-kickback/screenshot-1.png"
+        ]
+      },
+      "id": "nimiq/kickback",
+      "type": "nimiq",
+      "availability": "listed",
+      "submissions": [
+        {
+          "id": "cycle3/shrooms08",
+          "cycle": "cycle3",
+          "login": "shrooms08",
+          "name": "Kickback",
+          "url": "https://kickback-ecru.vercel.app/",
+          "source": "https://github.com/shrooms08/kickback",
+          "category": "Earn",
+          "description": "Stake NIM once with a direct-payout pool. About every 12 hours the pool pays you a kickback, and Kickback splits it the way you choose: send part to someone you care about, restake part, keep the rest. Your stake is never touched.",
+          "tagline": "Your staking rewards, shared the way you choose.",
+          "icon": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/icon.png",
+          "thumbnail": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/thumbnail.png",
+          "screenshots": [
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-1.jpg",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-2.jpg",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-3.jpg",
+            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-4.jpg"
+          ],
+          "video": "https://youtube.com/shorts/-LD9doYPqPE",
+          "pricing": "Free",
+          "submittedAt": "2026-11-11T09:06:45.985Z",
+          "teamName": "breeklayer",
+          "teamMembers": [],
+          "xAccount": "shroomsgotsol",
+          "award": {
+            "title": "Earn winner",
+            "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-3-winner-announcement/"
+          },
+          "launch": {
+            "status": "reachable",
+            "reason": "HTTP 200"
+          }
+        }
+      ]
     },
     {
       "name": "Kittora",
@@ -357,6 +419,7 @@
           "submittedAt": "2026-11-11T21:33:32.205Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "kittorasave",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -402,6 +465,7 @@
           "teamMembers": [
             "2"
           ],
+          "xAccount": "kaichaosun",
           "award": {
             "title": "1st place",
             "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-2-winner-announcement/"
@@ -451,6 +515,7 @@
           "submittedAt": "2026-11-10T05:54:41.711Z",
           "teamName": "Swift Bot Labs",
           "teamMembers": [],
+          "xAccount": "swiftbotlab",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -512,6 +577,7 @@
             "Ogowole Covenant",
             "Daniel Chidi"
           ],
+          "xAccount": "mercichidi",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -557,6 +623,7 @@
           "submittedAt": "2026-11-04T23:00:33.886Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "chrisgold__",
           "award": {
             "title": "Community Council Bonus",
             "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-3-winner-announcement/"
@@ -606,6 +673,7 @@
           "submittedAt": "2026-10-20T19:02:23.902Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "subimpact",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -635,6 +703,7 @@
           "submittedAt": "2026-09-06T21:09:37.867Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "subimpact",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -678,6 +747,7 @@
           "submittedAt": "2026-07-31T15:57:19.053Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "nimiqspace",
           "award": {
             "title": "1st place",
             "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-1-winner-announcement/"
@@ -727,6 +797,7 @@
           "submittedAt": "2026-07-30T11:15:16.955Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "NimJump",
           "award": {
             "title": "2nd place",
             "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-1-winner-announcement/"
@@ -778,6 +849,7 @@
           "teamMembers": [
             "Opeoluwa Mobolaji"
           ],
+          "xAccount": "olathepavilion",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -825,6 +897,7 @@
             "Emre Altinok",
             "Hasan Altinok"
           ],
+          "xAccount": "nimiqbase",
           "award": {
             "title": "Pay winner",
             "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-3-winner-announcement/"
@@ -874,6 +947,7 @@
           "submittedAt": "2026-09-15T15:20:41.637Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -934,6 +1008,7 @@
           "submittedAt": "2026-10-28T15:54:38.749Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "makeclipbag",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -963,6 +1038,7 @@
           "submittedAt": "2026-09-09T20:28:39.837Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "makeclipbag",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -1008,6 +1084,7 @@
           "submittedAt": "2026-10-19T20:02:29.475Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "heylogramtv",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -1070,6 +1147,7 @@
           "teamMembers": [
             "MrNetwork"
           ],
+          "xAccount": "tryponte",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -1114,6 +1192,7 @@
           "submittedAt": "2026-09-13T05:35:28.429Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "nimiqagent",
           "award": {
             "title": "3rd place",
             "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-2-winner-announcement/"
@@ -1163,6 +1242,7 @@
           "submittedAt": "2026-09-18T20:36:06.255Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "hyadav42774",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -1208,6 +1288,7 @@
           "submittedAt": "2026-11-07T12:49:12.685Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "usethence",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -1315,6 +1396,7 @@
           "teamMembers": [
             "4"
           ],
+          "xAccount": "a_nitapounds",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -1405,6 +1487,7 @@
           "submittedAt": "2026-07-31T23:11:35.659Z",
           "teamName": "Nexora",
           "teamMembers": [],
+          "xAccount": "0xaje_",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -1448,6 +1531,7 @@
           "submittedAt": "2026-07-31T19:30:44.970Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -1493,6 +1577,7 @@
           "submittedAt": "2026-07-31T01:10:00.000Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "0xkiddok",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -1536,6 +1621,7 @@
           "submittedAt": "2026-07-27T02:53:50.109Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "magnuskrypt",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -1583,6 +1669,7 @@
           "teamMembers": [
             "Kaushal Chaudhari"
           ],
+          "xAccount": "abhinavpangaria",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -1626,6 +1713,7 @@
           "submittedAt": "2026-07-31T17:56:38.623Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "curioswhispers",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -1669,6 +1757,7 @@
           "submittedAt": "2026-07-29T13:59:29.301Z",
           "teamName": "SimplePGP",
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -1714,6 +1803,7 @@
           "submittedAt": "2026-09-18T19:22:55.934Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "chrisgold__",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -1743,6 +1833,7 @@
           "submittedAt": "2026-07-31T22:53:10.720Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "chrisgold__",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -1788,6 +1879,7 @@
           "submittedAt": "2026-07-31T11:30:11.514Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "benra1sofian",
           "launch": {
             "status": "unconfirmed",
             "reason": "ABORT_ERR"
@@ -1833,6 +1925,7 @@
           "submittedAt": "2026-07-31T23:14:15.238Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "SimoFc10",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -1877,6 +1970,7 @@
           "submittedAt": "2026-07-26T20:15:14.403Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Shadrakbsh",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -1922,6 +2016,7 @@
           "teamMembers": [
             "Sulaiman Yusuf"
           ],
+          "xAccount": "craxy220",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -1967,6 +2062,7 @@
           "teamMembers": [
             "Azeez"
           ],
+          "xAccount": "nimiqpools",
           "launch": {
             "status": "unconfirmed",
             "reason": "ABORT_ERR"
@@ -2012,6 +2108,7 @@
           "submittedAt": "2026-07-31T13:12:50.704Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "acunetixtech001",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2056,6 +2153,7 @@
           "submittedAt": "2026-07-10T12:36:19.329Z",
           "teamName": "Doraking",
           "teamMembers": [],
+          "xAccount": "doraking_en",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2105,6 +2203,7 @@
             "Alveera (Speaker)",
             "Moses (Support)"
           ],
+          "xAccount": "xcrowhub",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2148,6 +2247,7 @@
           "submittedAt": "2026-07-30T20:06:44.054Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "zanbuilds",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2193,6 +2293,7 @@
           "submittedAt": "2026-07-30T21:40:56.848Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2237,6 +2338,7 @@
           "submittedAt": "2026-07-17T09:03:49.333Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "unlockmedias",
           "launch": {
             "status": "unconfirmed",
             "reason": "ABORT_ERR"
@@ -2282,6 +2384,7 @@
           "submittedAt": "2026-07-31T21:38:06.697Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "verilockonline",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2325,6 +2428,7 @@
           "submittedAt": "2026-07-16T12:22:42.270Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "nimipdotspace",
           "launch": {
             "status": "unconfirmed",
             "reason": "ENOTFOUND"
@@ -2370,6 +2474,7 @@
           "submittedAt": "2026-07-31T23:59:58.000Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2415,6 +2520,7 @@
           "submittedAt": "2026-07-29T17:26:12.754Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "saitama_xc",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -2462,6 +2568,7 @@
           "teamMembers": [
             "Grachi"
           ],
+          "xAccount": "grachidefi",
           "launch": {
             "status": "unconfirmed",
             "reason": "ENOTFOUND"
@@ -2507,6 +2614,7 @@
           "teamMembers": [
             "Solo - Jay"
           ],
+          "xAccount": "Jaydearcadian",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2551,6 +2659,7 @@
           "submittedAt": "2026-07-29T03:37:07.852Z",
           "teamName": "josueazc",
           "teamMembers": [],
+          "xAccount": "josueazcdev",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2595,6 +2704,7 @@
           "submittedAt": "2026-07-31T21:30:34.598Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "_votumm_",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2638,6 +2748,7 @@
           "submittedAt": "2026-07-29T22:57:02.164Z",
           "teamName": "Nimigora",
           "teamMembers": [],
+          "xAccount": "KehnMarv",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2685,6 +2796,7 @@
           "teamMembers": [
             "Christopher Okunade"
           ],
+          "xAccount": "nimiqagent",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2730,6 +2842,7 @@
           "teamMembers": [
             "1, Solo"
           ],
+          "xAccount": "bappeettt",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2779,6 +2892,7 @@
             "Juniper (ChatGPT 5.6)",
             "Raj (Gemini 3.6)"
           ],
+          "xAccount": "Lumacx2",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2822,6 +2936,7 @@
           "submittedAt": "2026-07-18T09:08:05.599Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "nimiqstake",
           "launch": {
             "status": "unconfirmed",
             "reason": "ENOTFOUND"
@@ -2867,6 +2982,7 @@
           "submittedAt": "2026-07-26T20:10:56.181Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "nimiqminiapps",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2912,6 +3028,7 @@
           "teamMembers": [
             "kenneth umoekpe"
           ],
+          "xAccount": "kennycrypt96",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -2957,6 +3074,7 @@
           "submittedAt": "2026-07-29T07:18:09.598Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "MystiqueMide",
           "award": {
             "title": "3rd place",
             "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-1-winner-announcement/"
@@ -3008,6 +3126,7 @@
           "teamMembers": [
             "None"
           ],
+          "xAccount": "De_xklusiv",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3051,6 +3170,7 @@
           "submittedAt": "2026-09-18T23:59:23.313Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "EmmanuelAje7",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3082,6 +3202,7 @@
           "teamMembers": [
             "Nil"
           ],
+          "xAccount": "EmmanuelAje7",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3129,6 +3250,7 @@
           "teamMembers": [
             "Adejoke"
           ],
+          "xAccount": "RastaDev_",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3160,6 +3282,7 @@
           "teamMembers": [
             "Adejoke"
           ],
+          "xAccount": "adejoke_btc",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3203,6 +3326,7 @@
           "submittedAt": "2026-09-14T14:51:34.442Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "nimga_pics",
           "launch": {
             "status": "unconfirmed",
             "reason": "ECONNREFUSED"
@@ -3230,6 +3354,7 @@
           "submittedAt": "2026-07-24T13:33:40.439Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "nimga_pics",
           "launch": {
             "status": "unconfirmed",
             "reason": "ECONNREFUSED"
@@ -3275,6 +3400,7 @@
           "submittedAt": "2026-09-01T09:23:28.884Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "NIM_Hunt",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -3304,6 +3430,7 @@
           "submittedAt": "2026-07-26T18:33:18.450Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "NIM_Hunt",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -3348,6 +3475,7 @@
           "submittedAt": "2026-07-11T11:26:58.040Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "vpn4access",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3393,6 +3521,7 @@
           "submittedAt": "2026-07-31T15:36:30.279Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3436,6 +3565,7 @@
           "submittedAt": "2026-07-30T07:40:02.850Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "unconfirmed",
             "reason": "Too many redirects"
@@ -3481,6 +3611,7 @@
           "submittedAt": "2026-07-31T18:41:24.413Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "yemigraffix",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -3531,6 +3662,7 @@
             "JAMES",
             "EDWARD"
           ],
+          "xAccount": "NimCapsule",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3564,6 +3696,7 @@
             "MOSES AYOMIDE",
             "PETER-OSAMOR ISAAC.C"
           ],
+          "xAccount": "NimCapsule",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3609,6 +3742,7 @@
           "submittedAt": "2026-07-22T13:52:57.252Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3657,6 +3791,7 @@
             "Robinson Barais",
             "Thomas Feuillâtre"
           ],
+          "xAccount": "PayShareApp",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3702,6 +3837,7 @@
           "teamMembers": [
             "tonywtf"
           ],
+          "xAccount": "piggyvault__",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3747,6 +3883,7 @@
           "submittedAt": "2026-07-31T18:35:15.301Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Ludarep",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -3792,6 +3929,7 @@
           "submittedAt": "2026-07-30T22:08:17.424Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "savage27z",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3835,6 +3973,7 @@
           "submittedAt": "2026-07-30T01:12:23.493Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Sandsk1n",
           "launch": {
             "status": "unconfirmed",
             "reason": "ECONNREFUSED"
@@ -3882,6 +4021,7 @@
           "teamMembers": [
             "@XdiamondOgodin1"
           ],
+          "xAccount": "0xVincentee",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3926,6 +4066,7 @@
           "submittedAt": "2026-07-30T02:20:22.924Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "sopskistar",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -3973,6 +4114,7 @@
           "teamMembers": [
             "Etuwoke Favour"
           ],
+          "xAccount": "finishr",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4017,6 +4159,7 @@
           "submittedAt": "2026-09-09T18:10:20.688Z",
           "teamName": "surfstyk",
           "teamMembers": [],
+          "xAccount": "surfstyk",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4046,6 +4189,7 @@
           "submittedAt": "2026-07-31T06:43:36.186Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "surfstyk",
           "launch": {
             "status": "unconfirmed",
             "reason": "ENOTFOUND"
@@ -4089,6 +4233,7 @@
           "submittedAt": "2026-07-31T15:57:23.500Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Emeka_builds",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4134,6 +4279,7 @@
           "submittedAt": "2026-07-29T21:32:35.195Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Timidan_x",
           "launch": {
             "status": "unconfirmed",
             "reason": "ENOTFOUND"
@@ -4179,6 +4325,7 @@
           "submittedAt": "2026-11-11T23:13:56.821Z",
           "teamName": "Tally",
           "teamMembers": [],
+          "xAccount": "winsznx",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4208,6 +4355,7 @@
           "submittedAt": "2026-07-31T23:57:12.344Z",
           "teamName": "Tally",
           "teamMembers": [],
+          "xAccount": "winsznx",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4252,6 +4400,7 @@
           "submittedAt": "2026-07-29T09:44:15.871Z",
           "teamName": "Yagami",
           "teamMembers": [],
+          "xAccount": "Coxo52534",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4298,6 +4447,7 @@
             "Juliana Udeorji",
             "Esther Welekwe"
           ],
+          "xAccount": "greater_glory20",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -4342,6 +4492,7 @@
           "submittedAt": "2026-09-12T05:10:26.245Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "mattdreams",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4390,6 +4541,7 @@
             "AJE OLUWASEUN",
             "AJE SUCCESS"
           ],
+          "xAccount": "0xaje_",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -4437,6 +4589,7 @@
           "teamMembers": [
             "Solo"
           ],
+          "xAccount": "0xkiddok",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4482,6 +4635,7 @@
           "submittedAt": "2026-09-18T23:17:27.658Z",
           "teamName": "Colab",
           "teamMembers": [],
+          "xAccount": "aqih0",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4525,6 +4679,7 @@
           "submittedAt": "2026-09-18T12:25:23.543Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "IamAlikeX",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4569,6 +4724,7 @@
           "submittedAt": "2026-09-03T00:56:01.947Z",
           "teamName": "De-Blephi",
           "teamMembers": [],
+          "xAccount": "ByphilemonHQ",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4614,13 +4770,15 @@
           "submittedAt": "2026-09-18T23:52:33.789Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "andjroo111",
           "award": {
             "title": "Tied 2nd place",
             "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-2-winner-announcement/"
           },
           "launch": {
             "status": "reachable",
-            "reason": "HTTP 200"
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
@@ -4661,6 +4819,7 @@
           "submittedAt": "2026-09-13T18:58:24.342Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4708,6 +4867,7 @@
           "teamMembers": [
             "Toshiro"
           ],
+          "xAccount": "aremu_ibrah1m",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4753,6 +4913,7 @@
           "submittedAt": "2026-09-18T07:23:54.843Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "AustinChris_",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4797,6 +4958,7 @@
           "submittedAt": "2026-09-10T12:59:13.978Z",
           "teamName": "OPERATOR",
           "teamMembers": [],
+          "xAccount": "Letsmakeit0",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4840,6 +5002,7 @@
           "submittedAt": "2026-09-18T23:41:35.240Z",
           "teamName": "Benita",
           "teamMembers": [],
+          "xAccount": "0x_beni_",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4884,6 +5047,7 @@
           "submittedAt": "2026-09-18T16:24:10.691Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "bholdguy",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -4927,6 +5091,7 @@
           "submittedAt": "2026-09-18T18:58:48.233Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "jasonbisimjang",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -4972,6 +5137,7 @@
           "submittedAt": "2026-09-18T21:04:59.131Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "BWBlit",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5017,6 +5183,7 @@
           "submittedAt": "2026-09-18T23:00:14.118Z",
           "teamName": "Bz Builds",
           "teamMembers": [],
+          "xAccount": "bhadmee",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5065,6 +5232,7 @@
             "Grace",
             "Grace"
           ],
+          "xAccount": "Real_sweetone",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5109,6 +5277,7 @@
           "submittedAt": "2026-09-17T01:27:56.841Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "dex_cipher",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5154,6 +5323,7 @@
           "teamMembers": [
             "N\\A"
           ],
+          "xAccount": "Zephyr_cryt",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5199,6 +5369,7 @@
           "submittedAt": "2026-09-18T23:05:25.935Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "szrxbt",
           "launch": {
             "status": "unavailable",
             "reason": "Launch URL points to youtu.be"
@@ -5246,6 +5417,7 @@
           "teamMembers": [
             "danielAsaboro"
           ],
+          "xAccount": "useLeash",
           "launch": {
             "status": "unconfirmed",
             "reason": "HTTP 530"
@@ -5290,6 +5462,7 @@
           "submittedAt": "2026-09-17T22:37:58.803Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "NimiqF",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5335,6 +5508,7 @@
           "submittedAt": "2026-09-18T20:00:12.290Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Datweb3guy",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5380,6 +5554,7 @@
           "submittedAt": "2026-09-18T23:53:24.688Z",
           "teamName": "axisops-tech",
           "teamMembers": [],
+          "xAccount": "StealthPay_nim",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -5424,6 +5599,7 @@
           "submittedAt": "2026-09-14T23:57:05.791Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5468,6 +5644,7 @@
           "submittedAt": "2026-09-18T23:41:54.892Z",
           "teamName": "axisops-tech",
           "teamMembers": [],
+          "xAccount": "payrun_nimiq",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -5516,6 +5693,7 @@
             "Ibrahim Arogundade",
             "Taiwo Omoyeni"
           ],
+          "xAccount": "TriplyOnNimiq",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -5561,6 +5739,7 @@
           "submittedAt": "2026-09-18T22:43:50.297Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "devendyyy",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5606,6 +5785,7 @@
           "teamMembers": [
             "Merie Mueni"
           ],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5651,6 +5831,7 @@
           "submittedAt": "2026-09-18T14:06:20.741Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5698,6 +5879,7 @@
           "teamMembers": [
             "Abdulmuiz Ademola Abdulkabir"
           ],
+          "xAccount": "dems_thepenlord",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5743,6 +5925,7 @@
           "submittedAt": "2026-09-18T23:38:58.121Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "emerxch",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5788,6 +5971,7 @@
           "submittedAt": "2026-09-08T14:19:50.963Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Ceo_TheWebDev",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5833,6 +6017,7 @@
           "submittedAt": "2026-09-16T16:53:57.796Z",
           "teamName": "Solo",
           "teamMembers": [],
+          "xAccount": "eric0xbt",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5878,6 +6063,7 @@
           "submittedAt": "2026-09-18T21:35:05.818Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "erz2121",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -5923,6 +6109,7 @@
           "submittedAt": "2026-09-18T22:11:50.203Z",
           "teamName": "Catalyst",
           "teamMembers": [],
+          "xAccount": "catalyst_coders",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -5968,6 +6155,7 @@
           "teamMembers": [
             "Opeyemi"
           ],
+          "xAccount": "Roy1919875",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6012,6 +6200,7 @@
           "submittedAt": "2026-09-18T19:48:13.000Z",
           "teamName": "Truly",
           "teamMembers": [],
+          "xAccount": "DefiPreacherr",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6058,6 +6247,7 @@
           "teamMembers": [
             "Miracle"
           ],
+          "xAccount": "PlayMimoApp",
           "launch": {
             "status": "unconfirmed",
             "reason": "HTTP 403"
@@ -6103,6 +6293,7 @@
           "submittedAt": "2026-09-01T09:23:09.001Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "FlockGGs",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6148,6 +6339,7 @@
           "teamMembers": [
             "zanbuilds"
           ],
+          "xAccount": "zanbuilds",
           "launch": {
             "status": "unconfirmed",
             "reason": "HTTP 503"
@@ -6192,6 +6384,7 @@
           "submittedAt": "2026-09-18T20:42:41.819Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "investormikeo2",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6235,6 +6428,7 @@
           "submittedAt": "2026-09-18T23:58:36.753Z",
           "teamName": "Caelum",
           "teamMembers": [],
+          "xAccount": "maisonlarii",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6278,6 +6472,7 @@
           "submittedAt": "2026-09-17T12:05:31.174Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -6323,6 +6518,7 @@
           "submittedAt": "2026-09-18T23:59:13.609Z",
           "teamName": "riot",
           "teamMembers": [],
+          "xAccount": "33xp_",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6342,7 +6538,7 @@
       "source": "https://github.com/imprint-hash/nimjar",
       "developer": "@imprint-hash",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unavailable",
       "submissions": [
         {
           "id": "cycle2/imprint-hash",
@@ -6368,9 +6564,10 @@
           "submittedAt": "2026-09-16T17:20:58.936Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "imprint_0x",
           "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
+            "status": "unavailable",
+            "reason": "HTTP 404"
           }
         }
       ]
@@ -6415,6 +6612,7 @@
           "teamMembers": [
             "grachidefi"
           ],
+          "xAccount": "grachidefi",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6458,6 +6656,7 @@
           "submittedAt": "2026-09-18T04:00:59.742Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6503,6 +6702,7 @@
           "submittedAt": "2026-09-17T00:48:48.357Z",
           "teamName": "Ralli",
           "teamMembers": [],
+          "xAccount": "codeX_james",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6550,6 +6750,7 @@
           "teamMembers": [
             "Jesse"
           ],
+          "xAccount": null,
           "award": {
             "title": "Tied 2nd place",
             "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-2-winner-announcement/"
@@ -6601,6 +6802,7 @@
           "teamMembers": [
             "Claude"
           ],
+          "xAccount": "julien59247787",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6632,6 +6834,7 @@
           "teamMembers": [
             "Claude"
           ],
+          "xAccount": "Julien59247787",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6676,6 +6879,7 @@
           "submittedAt": "2026-09-18T23:53:07.741Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "mackmv_",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6720,6 +6924,7 @@
           "submittedAt": "2026-09-15T10:37:21.459Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "De_Ice1",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6767,6 +6972,7 @@
           "teamMembers": [
             "Augustine Derek"
           ],
+          "xAccount": "Jasonfx90",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6811,6 +7017,7 @@
           "submittedAt": "2026-09-01T17:18:25.954Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "KHDigitalStudio",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6856,6 +7063,7 @@
           "submittedAt": "2026-09-16T23:54:21.775Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "larimcloud",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6899,6 +7107,7 @@
           "submittedAt": "2026-09-16T15:39:26.430Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "levithefirst",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6943,6 +7152,7 @@
           "submittedAt": "2026-09-15T16:17:45.337Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "cryptotudemun",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -6987,6 +7197,7 @@
           "submittedAt": "2026-09-18T23:36:28.627Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "sarusand0x",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7030,6 +7241,7 @@
           "submittedAt": "2026-09-04T18:23:43.918Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "mateojk_",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -7075,10 +7287,10 @@
           "submittedAt": "2026-09-12T01:33:58.776Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Nimiq_Cafe",
           "launch": {
             "status": "reachable",
-            "reason": "Previously reachable; latest check inconclusive",
-            "stale": true
+            "reason": "HTTP 200"
           }
         }
       ]
@@ -7123,6 +7335,7 @@
           "teamMembers": [
             "milliebanned"
           ],
+          "xAccount": "milliebanned",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7170,6 +7383,7 @@
           "teamMembers": [
             "Neon, Prateek"
           ],
+          "xAccount": "neon_isme",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 402"
@@ -7215,6 +7429,7 @@
           "submittedAt": "2026-09-18T09:31:18.330Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "mohammednusee",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7259,6 +7474,7 @@
           "submittedAt": "2026-09-18T21:41:20.340Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7302,6 +7518,7 @@
           "submittedAt": "2026-09-18T01:31:36.466Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "thedeafEYE",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7349,6 +7566,7 @@
           "teamMembers": [
             "N/A"
           ],
+          "xAccount": "encrypt_wizard",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7392,6 +7610,7 @@
           "submittedAt": "2026-09-18T01:33:27.666Z",
           "teamName": "Team Deaneries",
           "teamMembers": [],
+          "xAccount": "deaneries_",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7437,6 +7656,7 @@
           "submittedAt": "2026-09-18T15:13:33.177Z",
           "teamName": "MideLabs",
           "teamMembers": [],
+          "xAccount": "MystiqueMide",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7481,6 +7701,7 @@
           "submittedAt": "2026-09-11T20:44:06.782Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "NFTKINGIII",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -7529,6 +7750,7 @@
             "niceday miracle",
             "miracle alajemba"
           ],
+          "xAccount": "MiracleNic40883",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7572,6 +7794,7 @@
           "submittedAt": "2026-09-15T18:28:22.989Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "love_light_11",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7617,6 +7840,7 @@
           "submittedAt": "2026-09-15T12:58:17.295Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "nimz_online",
           "launch": {
             "status": "unconfirmed",
             "reason": "ECONNREFUSED"
@@ -7660,6 +7884,7 @@
           "submittedAt": "2026-09-13T21:18:35.763Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "nimiqbil",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -7704,6 +7929,7 @@
           "submittedAt": "2026-09-12T17:17:43.466Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "nimiq_nft",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7748,6 +7974,7 @@
           "submittedAt": "2026-09-12T02:19:25.003Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -7792,6 +8019,7 @@
           "submittedAt": "2026-09-09T18:02:24.580Z",
           "teamName": "Nimseal",
           "teamMembers": [],
+          "xAccount": "okoye_emma_obi",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7839,6 +8067,7 @@
           "teamMembers": [
             "None"
           ],
+          "xAccount": "Web3Launcher",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7884,6 +8113,7 @@
           "submittedAt": "2026-09-15T18:18:12.117Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Inertiastudiong",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7927,6 +8157,7 @@
           "submittedAt": "2026-09-18T23:03:15.522Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "papito_dele",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -7972,6 +8203,7 @@
           "submittedAt": "2026-09-17T19:10:26.570Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "onchaindc",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 402"
@@ -8019,6 +8251,7 @@
           "teamMembers": [
             "none"
           ],
+          "xAccount": "turnttfup99",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8067,6 +8300,7 @@
             "Winnifred - CEO",
             "Samuel - CTO"
           ],
+          "xAccount": "real_winni3",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8114,6 +8348,7 @@
           "teamMembers": [
             "Samuel Chisom"
           ],
+          "xAccount": "otaikisadiq",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 402"
@@ -8159,6 +8394,7 @@
           "submittedAt": "2026-09-18T15:48:20.982Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8204,6 +8440,7 @@
           "submittedAt": "2026-09-12T16:58:24.111Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8251,6 +8488,7 @@
           "teamMembers": [
             "Favour Smart"
           ],
+          "xAccount": "SuperDevFavour",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8297,6 +8535,7 @@
           "teamMembers": [
             "Joseph Cook"
           ],
+          "xAccount": "PhosterLabs",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8341,6 +8580,7 @@
           "submittedAt": "2026-09-14T06:30:49.421Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "PinnacleCrypt",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8386,6 +8626,7 @@
           "submittedAt": "2026-09-17T22:05:42.637Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Pizzy_lee__",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8431,6 +8672,7 @@
           "submittedAt": "2026-09-18T11:00:18.606Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "TheVarian_t",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8476,6 +8718,7 @@
           "teamMembers": [
             "Fabe"
           ],
+          "xAccount": "1fabe1",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8495,7 +8738,7 @@
       "source": "https://github.com/ramakrishnanhulk20/vettai",
       "developer": "@ramakrishnanhulk20",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unavailable",
       "submissions": [
         {
           "id": "cycle2/ramakrishnanhulk20",
@@ -8521,9 +8764,10 @@
           "submittedAt": "2026-09-17T13:53:33.697Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "ram_krish2000",
           "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
+            "status": "unavailable",
+            "reason": "HTTP 404"
           }
         }
       ]
@@ -8568,6 +8812,7 @@
           "teamMembers": [
             "Iyanuoluwa Adewale"
           ],
+          "xAccount": "omowumiRahmat",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8616,6 +8861,7 @@
             "abdulafeez arogundade",
             "Hellen Dolapo"
           ],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8661,6 +8907,7 @@
           "submittedAt": "2026-09-18T09:20:00.000Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "rickbk199376",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8706,6 +8953,7 @@
           "submittedAt": "2026-09-18T22:12:56.134Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "EminKutluAi",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8751,6 +8999,7 @@
           "teamMembers": [
             "Knowledge"
           ],
+          "xAccount": "Sabercodes123",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8796,6 +9045,7 @@
           "submittedAt": "2026-09-17T04:14:41.310Z",
           "teamName": "non",
           "teamMembers": [],
+          "xAccount": "Rifatncr7",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8839,6 +9089,7 @@
           "submittedAt": "2026-09-16T21:21:47.125Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "sammyxxiv",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -8884,6 +9135,7 @@
           "teamMembers": [
             "Otaiki Sadiq"
           ],
+          "xAccount": "PlayTerreno",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 402"
@@ -8927,6 +9179,7 @@
           "submittedAt": "2026-09-18T23:54:14.431Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "obsidian98_",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -8971,6 +9224,7 @@
           "submittedAt": "2026-09-13T18:24:54.087Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "onadeonft",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9016,6 +9270,7 @@
           "submittedAt": "2026-09-18T22:56:24.133Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Itzobiszn",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9063,6 +9318,7 @@
           "teamMembers": [
             "@RicoMaverick"
           ],
+          "xAccount": "nimiqnames",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9108,6 +9364,7 @@
           "submittedAt": "2026-09-17T20:29:53.960Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "shreyyyshth",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9153,6 +9410,7 @@
           "submittedAt": "2026-09-16T10:49:26.389Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "shroomsgotsol",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9201,6 +9459,7 @@
             "Bamigboye Ayodeji Temitope",
             "QuickNode"
           ],
+          "xAccount": "0xSkinny001",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9246,6 +9505,7 @@
           "submittedAt": "2026-09-13T15:23:02.216Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "sniperchief_001",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9293,6 +9553,7 @@
           "teamMembers": [
             "Desh"
           ],
+          "xAccount": "soke_decentra",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9337,6 +9598,7 @@
           "submittedAt": "2026-09-10T08:35:02.477Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Spagero71",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9380,6 +9642,7 @@
           "submittedAt": "2026-09-17T14:42:34.962Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "etudaye_fn",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9427,6 +9690,7 @@
           "teamMembers": [
             "Codex"
           ],
+          "xAccount": "Akanbilabs",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9472,6 +9736,7 @@
           "submittedAt": "2026-09-04T13:29:49.790Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "fwteevincs",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9518,6 +9783,7 @@
           "teamMembers": [
             "Charliegonebrown"
           ],
+          "xAccount": "winsoonbob",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9561,6 +9827,7 @@
           "submittedAt": "2026-09-18T22:20:25.544Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "papajimjams",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9605,6 +9872,7 @@
           "submittedAt": "2026-09-18T13:47:47.533Z",
           "teamName": "Tolu's Team",
           "teamMembers": [],
+          "xAccount": "Toluinweb3",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9650,6 +9918,7 @@
           "submittedAt": "2026-09-18T10:46:52.228Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "0xBonge",
           "launch": {
             "status": "unconfirmed",
             "reason": "ABORT_ERR"
@@ -9695,6 +9964,7 @@
           "submittedAt": "2026-09-14T20:31:06.662Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "uyscuttyy",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9739,6 +10009,7 @@
           "submittedAt": "2026-09-18T23:09:46.698Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Web3Kyami",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9787,6 +10058,7 @@
             "@IamOloba_",
             "@winsznx"
           ],
+          "xAccount": "NimRelay",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9832,6 +10104,7 @@
           "submittedAt": "2026-09-17T03:25:54.880Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9875,6 +10148,7 @@
           "submittedAt": "2026-08-30T18:49:26.853Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "landlordrice",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9920,6 +10194,7 @@
           "submittedAt": "2026-09-17T17:47:53.429Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "0x_zachh",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -9965,6 +10240,7 @@
           "submittedAt": "2026-09-07T19:11:10.349Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -10008,6 +10284,7 @@
           "submittedAt": "2026-09-13T16:56:35.458Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -10053,6 +10330,7 @@
           "submittedAt": "2026-09-18T17:01:49.195Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "zintarh_dev",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10098,6 +10376,7 @@
           "submittedAt": "2026-11-11T04:37:53.722Z",
           "teamName": "Captain",
           "teamMembers": [],
+          "xAccount": "CaptainonX",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10141,6 +10420,7 @@
           "submittedAt": "2026-10-30T06:31:58.859Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "0xDfinity",
           "launch": {
             "status": "unavailable",
             "reason": "Expected a public HTTPS app URL"
@@ -10185,6 +10465,7 @@
           "submittedAt": "2026-11-11T07:16:41.196Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Saroj11862735",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10204,7 +10485,7 @@
       "source": "https://github.com/adam21426384/Deal-Jar.git",
       "developer": "@adam21426384",
       "featured": false,
-      "availability": "unconfirmed",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle3/adam21426384",
@@ -10230,9 +10511,11 @@
           "submittedAt": "2026-11-11T06:10:30.534Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "bylinespace",
           "launch": {
-            "status": "unconfirmed",
-            "reason": "HTTP 503"
+            "status": "reachable",
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
@@ -10273,6 +10556,7 @@
           "submittedAt": "2026-11-08T13:24:20.879Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "OxMonarch",
           "launch": {
             "status": "unavailable",
             "reason": "Launch URL points to x.com"
@@ -10316,6 +10600,7 @@
           "submittedAt": "2026-11-10T13:31:06.142Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10335,7 +10620,7 @@
       "source": "https://github.com/Alike001/nimclaim",
       "developer": "@Alike001",
       "featured": false,
-      "availability": "unconfirmed",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle3/alike001",
@@ -10359,9 +10644,11 @@
           "submittedAt": "2026-11-11T23:48:40.846Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "IamAlikeX",
           "launch": {
-            "status": "unconfirmed",
-            "reason": "HTTP 503"
+            "status": "reachable",
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
@@ -10402,6 +10689,7 @@
           "submittedAt": "2026-11-10T22:18:52.879Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "sigma_dexx",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10421,7 +10709,7 @@
       "source": "https://github.com/avaramahmood/nimstage",
       "developer": "@avaramahmood",
       "featured": false,
-      "availability": "unconfirmed",
+      "availability": "reachable",
       "submissions": [
         {
           "id": "cycle3/avaramahmood",
@@ -10447,9 +10735,11 @@
           "submittedAt": "2026-11-09T09:19:15.777Z",
           "teamName": "Mahmood",
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
-            "status": "unconfirmed",
-            "reason": "HTTP 503"
+            "status": "reachable",
+            "reason": "Previously reachable; latest check inconclusive",
+            "stale": true
           }
         }
       ]
@@ -10496,6 +10786,7 @@
             "Owo",
             "Falcon"
           ],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10541,6 +10832,7 @@
           "submittedAt": "2026-11-10T22:56:05.305Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "bennytimz",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10586,6 +10878,7 @@
           "submittedAt": "2026-11-09T19:03:49.154Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Lutvi_ansyah",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10631,6 +10924,7 @@
           "submittedAt": "2026-11-01T07:50:23.683Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Real_sweetone",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10676,6 +10970,7 @@
           "submittedAt": "2026-11-10T19:29:20.028Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "chandraprtmar",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10721,6 +11016,7 @@
           "submittedAt": "2026-11-10T11:54:40.810Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "SheikResearch",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10764,6 +11060,7 @@
           "submittedAt": "2026-11-11T18:11:18.244Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "ToluDavid29",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10808,6 +11105,7 @@
           "submittedAt": "2026-11-11T23:57:26.693Z",
           "teamName": "DawnikHQ",
           "teamMembers": [],
+          "xAccount": "dawnik",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10851,6 +11149,7 @@
           "submittedAt": "2026-11-11T12:55:42.798Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "infinitywarlord",
           "launch": {
             "status": "unconfirmed",
             "reason": "HTTP 503"
@@ -10897,6 +11196,7 @@
           "teamMembers": [
             "gbeja toyosi"
           ],
+          "xAccount": "thoyourbaby",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10942,6 +11242,7 @@
           "submittedAt": "2026-11-11T07:07:46.297Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "LazyGenius_1st",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -10987,6 +11288,7 @@
           "submittedAt": "2026-11-11T20:55:08.935Z",
           "teamName": "DUKERS",
           "teamMembers": [],
+          "xAccount": "starduke001",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11031,6 +11333,7 @@
           "submittedAt": "2026-11-10T08:48:29.197Z",
           "teamName": "Efecode",
           "teamMembers": [],
+          "xAccount": "efecode",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11074,6 +11377,7 @@
           "submittedAt": "2026-11-05T10:35:32.719Z",
           "teamName": "Solo · Caesar (Jiachen Xie) · GitHub er-s-an",
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11119,6 +11423,7 @@
           "submittedAt": "2026-11-11T21:16:06.346Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "jigz_crypto",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11163,6 +11468,7 @@
           "submittedAt": "2026-11-11T12:34:43.942Z",
           "teamName": "eric.eth",
           "teamMembers": [],
+          "xAccount": "eric0xbt",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11208,6 +11514,7 @@
           "submittedAt": "2026-11-11T23:39:13.624Z",
           "teamName": "Catalyst",
           "teamMembers": [],
+          "xAccount": "catalyst_hub_",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11255,6 +11562,7 @@
           "teamMembers": [
             "Benita Ukachi"
           ],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11300,6 +11608,7 @@
           "submittedAt": "2026-11-11T23:59:41.580Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11344,6 +11653,7 @@
           "submittedAt": "2026-11-10T23:16:16.015Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "zanbuilds",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11388,6 +11698,7 @@
           "submittedAt": "2026-11-11T07:26:41.981Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "areyourcrrypt",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11431,6 +11742,7 @@
           "submittedAt": "2026-11-10T14:26:55.877Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "GarryMike_M",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11475,6 +11787,7 @@
           "submittedAt": "2026-11-02T09:53:34.526Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "hiatusmeansrest",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11520,6 +11833,7 @@
           "submittedAt": "2026-10-31T13:52:38.968Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "GodspowerUnk",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11565,6 +11879,7 @@
           "submittedAt": "2026-11-05T20:11:03.963Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11609,6 +11924,7 @@
           "submittedAt": "2026-11-11T07:49:51.047Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Harsh2679956149",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11654,6 +11970,7 @@
           "submittedAt": "2026-10-24T21:58:06.362Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "jaykosai",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11699,6 +12016,7 @@
           "submittedAt": "2026-11-10T15:53:08.471Z",
           "teamName": "KAZZYSAX",
           "teamMembers": [],
+          "xAccount": "saxxyweb3",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11742,6 +12060,7 @@
           "submittedAt": "2026-11-11T23:11:09.815Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "heykinnu",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11785,6 +12104,7 @@
           "submittedAt": "2026-11-06T17:51:49.441Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "cryptotudemun",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11830,6 +12150,7 @@
           "submittedAt": "2026-11-11T20:54:38.699Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "_arpit1",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11873,6 +12194,7 @@
           "submittedAt": "2026-11-08T22:09:16.526Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11917,6 +12239,7 @@
           "submittedAt": "2026-11-10T16:45:19.028Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -11962,6 +12285,7 @@
           "submittedAt": "2026-10-31T12:31:03.322Z",
           "teamName": "Mbanya Dev",
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12007,6 +12331,7 @@
           "submittedAt": "2026-11-03T17:18:45.198Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "0xMemeshe",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -12054,6 +12379,7 @@
           "teamMembers": [
             "Blessing"
           ],
+          "xAccount": "breadcoop",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12098,6 +12424,7 @@
           "submittedAt": "2026-11-02T01:32:40.105Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12142,6 +12469,7 @@
           "submittedAt": "2026-11-11T17:12:30.583Z",
           "teamName": "MideLabs",
           "teamMembers": [],
+          "xAccount": "MystiqueMide",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12187,6 +12515,7 @@
           "submittedAt": "2026-11-06T18:14:05.705Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "nimiqfyi",
           "award": {
             "title": "On/Off-Ramp winner",
             "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-3-winner-announcement/"
@@ -12234,6 +12563,7 @@
           "submittedAt": "2026-11-10T20:27:48.283Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "e_subutai",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12278,6 +12608,7 @@
           "submittedAt": "2026-10-30T20:20:47.613Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "onadeonft",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12323,6 +12654,7 @@
           "submittedAt": "2026-11-10T18:50:53.683Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "turnttfup99",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12373,6 +12705,7 @@
             "Angel Rapture",
             "Mount Josh"
           ],
+          "xAccount": "__official__1",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12392,7 +12725,7 @@
       "source": "https://github.com/Prashant-thakur77/Zamu",
       "developer": "@Prashant-thakur77",
       "featured": false,
-      "availability": "reachable",
+      "availability": "unconfirmed",
       "submissions": [
         {
           "id": "cycle3/prashant-thakur77",
@@ -12418,9 +12751,10 @@
           "submittedAt": "2026-11-10T19:38:16.280Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "2730Thakur12618",
           "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
+            "status": "unconfirmed",
+            "reason": "ABORT_ERR"
           }
         }
       ]
@@ -12465,6 +12799,7 @@
           "teamMembers": [
             "RaYYeR220"
           ],
+          "xAccount": "BazydloMis57623",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12509,6 +12844,7 @@
           "submittedAt": "2026-11-10T14:04:22.522Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "ritesh5969",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12554,6 +12890,7 @@
           "submittedAt": "2026-11-10T16:03:07.803Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "0xrushya",
           "launch": {
             "status": "unavailable",
             "reason": "HTTP 404"
@@ -12599,54 +12936,7 @@
           "submittedAt": "2026-11-11T04:48:28.403Z",
           "teamName": null,
           "teamMembers": [],
-          "launch": {
-            "status": "reachable",
-            "reason": "HTTP 200"
-          }
-        }
-      ]
-    },
-    {
-      "id": "competition/cycle3/shrooms08",
-      "slug": "shrooms08",
-      "type": null,
-      "category": null,
-      "name": "Kickback",
-      "url": "https://kickback-ecru.vercel.app/",
-      "description": "Your staking rewards, shared the way you choose.",
-      "logo": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/icon.png",
-      "source": "https://github.com/shrooms08/kickback",
-      "developer": "@shrooms08",
-      "featured": false,
-      "availability": "reachable",
-      "submissions": [
-        {
-          "id": "cycle3/shrooms08",
-          "cycle": "cycle3",
-          "login": "shrooms08",
-          "name": "Kickback",
-          "url": "https://kickback-ecru.vercel.app/",
-          "source": "https://github.com/shrooms08/kickback",
-          "category": "Earn",
-          "description": "Stake NIM once with a direct-payout pool. About every 12 hours the pool pays you a kickback, and Kickback splits it the way you choose: send part to someone you care about, restake part, keep the rest. Your stake is never touched.",
-          "tagline": "Your staking rewards, shared the way you choose.",
-          "icon": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/icon.png",
-          "thumbnail": "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/thumbnail.png",
-          "screenshots": [
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-1.jpg",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-2.jpg",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-3.jpg",
-            "https://raw.githubusercontent.com/nimiq/miniappscompetition-submissions/3104020ea3121a3a87222fbf6f200a52c67609b3/cycle3/shrooms08/screenshot-4.jpg"
-          ],
-          "video": "https://youtube.com/shorts/-LD9doYPqPE",
-          "pricing": "Free",
-          "submittedAt": "2026-11-11T09:06:45.985Z",
-          "teamName": "breeklayer",
-          "teamMembers": [],
-          "award": {
-            "title": "Earn winner",
-            "announcement": "https://www.nimiq.com/blog/mini-apps-competition-cycle-3-winner-announcement/"
-          },
+          "xAccount": "aiwithshai",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12691,6 +12981,7 @@
           "submittedAt": "2026-11-10T22:47:57.512Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "Emeraldpop15035",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12738,6 +13029,7 @@
           "teamMembers": [
             "Soham Juneja"
           ],
+          "xAccount": "juneja_soham",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12785,6 +13077,7 @@
           "teamMembers": [
             "sujal das"
           ],
+          "xAccount": "sujalda16406892",
           "launch": {
             "status": "unconfirmed",
             "reason": "HTTP 503"
@@ -12830,6 +13123,7 @@
           "submittedAt": "2026-11-11T23:10:55.263Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "SyedMuz09713276",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12875,6 +13169,7 @@
           "submittedAt": "2026-11-08T21:31:41.760Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "fwteevincs",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12919,6 +13214,7 @@
           "submittedAt": "2026-11-11T23:17:19.259Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "ineednoname006",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -12964,6 +13260,7 @@
           "submittedAt": "2026-11-08T17:24:30.014Z",
           "teamName": "Eagle",
           "teamMembers": [],
+          "xAccount": "theeagle2407",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -13009,6 +13306,7 @@
           "submittedAt": "2026-11-11T16:40:42.535Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "tobadaniel_",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -13053,6 +13351,7 @@
           "submittedAt": "2026-11-07T15:29:26.832Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -13097,6 +13396,7 @@
           "submittedAt": "2026-11-11T23:01:40.967Z",
           "teamName": "NimiSave",
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -13142,6 +13442,7 @@
           "submittedAt": "2026-10-24T20:36:58.622Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -13187,6 +13488,7 @@
           "submittedAt": "2026-11-10T17:25:18.533Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": "3amer_osama",
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
@@ -13231,11 +13533,110 @@
           "submittedAt": "2026-11-11T20:30:00.212Z",
           "teamName": null,
           "teamMembers": [],
+          "xAccount": null,
           "launch": {
             "status": "reachable",
             "reason": "HTTP 200"
           }
         }
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "id": "grow-your-nim",
+      "title": "Grow your NIM",
+      "description": "Staking, rewards and yield",
+      "apps": [
+        "nimiq/kuza",
+        "nimiq/nimbooks",
+        "nimiq/cedinest",
+        "competition/cycle2/julien59247787",
+        "competition/cycle3/bennytimz",
+        "nimiq/kickback",
+        "competition/cycle3/efeaizesogie",
+        "competition/cycle3/onad1ocrypto"
+      ]
+    },
+    {
+      "id": "save-together",
+      "title": "Save together",
+      "description": "Savings circles with friends and family",
+      "apps": [
+        "nimiq/kittora",
+        "competition/cycle1/ajanaku1",
+        "competition/cycle1/successaje",
+        "competition/cycle3/mettodo",
+        "competition/cycle3/calebux",
+        "competition/cycle3/harshyadav442277",
+        "competition/cycle3/minorcoder"
+      ]
+    },
+    {
+      "id": "spend-nim",
+      "title": "Spend your NIM",
+      "description": "Bills, gift cards and shops",
+      "apps": [
+        "nimiq/nimshop",
+        "nimiq/abapay",
+        "nimiq/nimstamp",
+        "competition/cycle3/aoki-non",
+        "competition/cycle2/aremuibrahim2222",
+        "competition/cycle3/fozagtx"
+      ]
+    },
+    {
+      "id": "split-the-bill",
+      "title": "Split the bill",
+      "description": "Share costs and settle up in a tap",
+      "apps": [
+        "nimiq/pigeon",
+        "competition/cycle3/ahkimochi",
+        "competition/cycle3/er-s-an",
+        "competition/cycle1/winsznx",
+        "competition/cycle1/dorakingx",
+        "competition/cycle2/erz2121",
+        "competition/cycle1/rbarais"
+      ]
+    },
+    {
+      "id": "cash-in-and-out",
+      "title": "Cash in and out",
+      "description": "Turn NIM into local money and back",
+      "apps": [
+        "nimiq/ferry",
+        "nimiq/ponte",
+        "nimiq/nimpoint",
+        "competition/cycle3/mbanyadev",
+        "competition/cycle3/jaywebtech",
+        "competition/cycle3/nimiqblue",
+        "competition/cycle3/theageofprimes"
+      ]
+    },
+    {
+      "id": "get-paid",
+      "title": "Get paid",
+      "description": "Invoices, payment links and tips",
+      "apps": [
+        "nimiq/nimbill",
+        "competition/cycle2/aloziephilemon5-dotcom",
+        "competition/cycle3/binasalama12",
+        "competition/cycle3/tobadaniel",
+        "competition/cycle3/madztipjar",
+        "competition/cycle3/davidsalako809-rgb"
+      ]
+    },
+    {
+      "id": "play-and-win",
+      "title": "Play and win",
+      "description": "Skill games with NIM on the line",
+      "apps": [
+        "nimiq/nimjump",
+        "nimiq/nimbles",
+        "nimiq/darkfall",
+        "nimiq/nimtris",
+        "nimiq/playnimiq",
+        "nimiq/lemur-blocks"
       ]
     }
   ]
